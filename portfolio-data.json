@@ -1,0 +1,435 @@
+{
+ "v": 1,
+ "template": "mono",
+ "info": {
+  "nameKo": "김동근",
+  "nameEn": "Kim, Dong-Geun",
+  "email": "ehdrms6920@naver.com",
+  "insta": "@dongglleee",
+  "school": "호서대학교 실내디자인학과",
+  "titleKo": "여각 | 旅閣",
+  "titleEn": "YEOGAK",
+  "subtitle": "굴 패각 순환형 지역생활문화거점",
+  "concept": "남겨진 것의 흔적에서 새로운 쓰임을 발견하고, 지역의 삶으로 되돌린다.",
+  "keywords": [
+   "Trace",
+   "Layer",
+   "Circulation"
+  ],
+  "desc": "여각 | 旅閣\n남겨진 것을 위한 공간\n\n남겨진 것은 그 쓰임을 다한 것인가.\n\n여각은 통영의 굴 양식 산업에서 발생하는 폐패각을 새로운 공간적 자원으로 바라보는 데서 출발한다. 버려진 물질을 단순히 재활용하는 것을 넘어, 그 안에 축적된 시간과 흔적, 물질의 본질적 가치를 탐구한다.\n\n굴 패각이 지닌 층위, 결, 개폐, 틈과 파편의 조형적 특성을 관찰하고 이를 건축의 매스와 재료, 공간의 시퀀스로 번역하였다. 패각은 공간을 구성하는 물질이자 지역의 산업과 자연, 사람을 연결하는 매개체가 된다.\n\n식문화, 전시, 체험, 열람과 휴식의 프로그램을 통해 물질의 순환이 지역의 일상으로 확장되는 장소를 제안한다.\n\n여각은 남겨진 것의 끝이 아닌, 새로운 쓰임의 시작을 담는 공간이다.",
+  "loc": "경상남도 통영시 원평리 일대",
+  "program": "복합문화공간",
+  "area": "",
+  "year": "2026",
+  "positioning": "이미 존재하는 가치를 발견하고 그 안에 필요한 변화를 제안한다.",
+  "about": "남겨진 것은 사라지는 것이 아니라,\n또 다른 시간의 시작이 된다.\n\n물질이 부서지고, 흩어지고, 다시 쌓이는 과정.\n그 흔적들이 모여 하나의 공간이 된다.\n\n무엇을 만들 것인가보다,\n왜 이 공간이 존재해야 하는가를 먼저 질문했다.\n\n그곳에 살아가는 사람들의 이야기에 귀를 기울이며, 그들이 마주한 문제와 진정으로 필요로 하는 것이 무엇인지 이해하고자 했다.\n\n현장을 관찰하고 인터뷰를 이어가는 과정에서, 표면에 드러난 현상 너머의 본질을 발견하고자 했다.\n\n디자인은 단순히 새로운 형태를 만드는 일이 아니라, 이미 존재하는 가치를 발견하고 그 안에 필요한 변화를 제안하는 일이라고 생각한다.\n\n여각(旅閣)은 이러한 질문에서 출발한 하나의 공간적 응답이다.\n\n버려진 굴패각에 남겨진 시간과 물질의 흔적을 관찰하고, 그 속에서 발견한 층위와 틈, 분절의 질서를 건축적 언어로 재해석하고자 했다.\n\n실제 굴패각을 파쇄하고 입자의 크기와 질감, 표면의 특성을 탐구하는 물질 실험을 진행했다. 그 과정에서 발견한 물질의 질서를 공간의 형태와 재료, 빛과 동선으로 확장하고자 했다.\n\n폐기된 물질은 새로운 쓰임의 가능성을 얻고,\n공간은 그 변화의 과정을 경험하고 기억하는 장소가 된다.\n\nAn architectural film exploring the afterlife of materials.\n\nFrom fragments to traces,\nfrom what remains to what begins.\n\nArchitecture, Visualization & Film by Donggeun Kim\n\nSite — Tongyeong, South Korea\nYear — 2026\n\n©김동근",
+  "youtube": "https://youtu.be/nLmSrQjoVqA?si=KpzK43s2TwJegjOz",
+  "github": "ehdrms6920@naver.com",
+  "repoMode": "user",
+  "repo": "portfolio"
+ },
+ "brand": {
+  "c1": "#2B2A28",
+  "c2": "#E0E0E0",
+  "c3": "#FFFFFF",
+  "font": "minimal",
+  "bg": "black"
+ },
+ "motion": {
+  "intro": "curtain",
+  "reveal": "fade",
+  "image": "zoom",
+  "progress": true,
+  "marquee": true,
+  "cursor": false
+ },
+ "sections": {
+  "concept": true,
+  "video": true,
+  "gallery": true,
+  "process": true,
+  "drawing": true,
+  "panel": true,
+  "about": true
+ },
+ "images": [
+  {
+   "out": "01-hero.jpg",
+   "name": "여각 메인 갈까?.png",
+   "cat": "hero",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "02-render.jpg",
+   "name": "엔트 ㄹㅇpng.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "03-render.jpg",
+   "name": "엔트 (1).png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "04-render.jpg",
+   "name": "굴밥상_진짜.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "05-render.jpg",
+   "name": "굴밥상앉은디테일_최종.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "06-render.jpg",
+   "name": "패각정원최종.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1522
+  },
+  {
+   "out": "07-render.jpg",
+   "name": "패각정원메인_1.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "08-render.jpg",
+   "name": "패각정원메인조각1_최종.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "09-render.jpg",
+   "name": "패각정원 최종.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "10-render.jpg",
+   "name": "체험디테일_3최종.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "11-render.jpg",
+   "name": "체험디테일최종.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "12-render.jpg",
+   "name": "패각서가_최종.png",
+   "cat": "render",
+   "caption": "",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "13-process.jpg",
+   "name": "DSCF9846.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "14-process.jpg",
+   "name": "DSCF9844.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "15-process.jpg",
+   "name": "DSCF9843.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "16-process.jpg",
+   "name": "DSCF9842.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "17-process.jpg",
+   "name": "DSCF9841.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "18-process.jpg",
+   "name": "DSCF9840.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "19-process.jpg",
+   "name": "DSCF9839.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "20-process.jpg",
+   "name": "DSCF9838.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "21-process.jpg",
+   "name": "DSCF9837.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "22-process.jpg",
+   "name": "DSCF9836.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "23-process.jpg",
+   "name": "DSCF9835.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "24-process.jpg",
+   "name": "DSCF9834.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "25-process.jpg",
+   "name": "DSCF9821.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "26-process.jpg",
+   "name": "DSCF9820.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "27-process.jpg",
+   "name": "DSCF9819.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "28-process.jpg",
+   "name": "DSCF9818.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "29-process.jpg",
+   "name": "DSCF9817.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "30-process.jpg",
+   "name": "DSCF9816.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "31-process.jpg",
+   "name": "김동근_보고서02.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "32-process.jpg",
+   "name": "김동근_보고서03.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "33-process.jpg",
+   "name": "김동근_보고서04.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "34-process.jpg",
+   "name": "김동근_보고서05.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "35-process.jpg",
+   "name": "김동근_보고서06.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "36-process.jpg",
+   "name": "김동근_보고서07.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "37-process.jpg",
+   "name": "김동근_보고서08.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "38-process.jpg",
+   "name": "김동근_보고서09.jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 1920,
+   "h": 1358
+  },
+  {
+   "out": "39-process.jpg",
+   "name": "DSCF9805.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "40-process.jpg",
+   "name": "DSCF9803.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "41-process.jpg",
+   "name": "DSCF9801.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "42-process.jpg",
+   "name": "DSCF9800.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "43-process.jpg",
+   "name": "DSCF9799.JPG",
+   "cat": "process",
+   "caption": "",
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "out": "44-process.jpg",
+   "name": "DSCF7865 (1).jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "45-process.jpg",
+   "name": "DSCF7864 (1).jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "46-process.jpg",
+   "name": "DSCF7863 (1).jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "47-process.jpg",
+   "name": "DSCF7860 (1).jpg",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  }
+ ],
+ "videos": [],
+ "savedAt": "2026-12-10T02:50:27.623Z"
+}
